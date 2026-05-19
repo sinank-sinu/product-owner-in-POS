@@ -1,0 +1,14 @@
+<!--<?xml version="1.0" encoding="utf-8"?>-->
+<!--<templates id="template" xml:space="preserve">-->
+<!--    <t t-name="OrderReceiptInherit" t-inherit="point_of_sale.OrderReceipt" t-inherit-mode="extension" owl="1">-->
+<!--        <xpath expr="//t t-foreach="receipt.orderlines" t-as="line" position="inside">-->
+<!--            <t t-if="line.product_owner_id">-->
+<!--                <div class="pos-receipt-left-padding" style="font-size: 0.8em; color: #555;">-->
+<!--                  Owner: <t t-esc="line.product_owner_id[1]"/>-->
+<!--               </div>-->
+
+
+<!--    </t>-->
+<!--        </xpath>-->
+<!--    </t>-->
+<!--</templates>-->
