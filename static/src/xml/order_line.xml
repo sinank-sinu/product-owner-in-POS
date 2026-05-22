@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates id="template" xml:space="preserve">
-    <t t-inherit="point_of_sale.Orderline" t-inherit-mode="extension">
-        <xpath expr="//div[@t-if='props.showTaxGroupLabels']" position="inside">
-           <t t-if="props.line.get_product().product_owner_id">
-                <span class="product-owner" style="font-size: 0.8em; color: #777; display: block;">
-                    Owner: <t t-esc="props.line.get_product().product_owner_id[1]"/>
-                </span>
-            </t>
+    <t t-name="order_line_inherit" t-inherit="point_of_sale.Orderline" t-inherit-mode="extension" >
+        <xpath expr="//ul[hasclass('info-list')]" position="inside">
+                <span>Owner:<t t-esc="productOwnerName" /> </span>
+
+
         </xpath>
     </t>
 </templates>
-
-
